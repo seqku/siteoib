@@ -1,4 +1,3 @@
-import AnimatedLayout from "./components/layoutcomponents/AnimatedLayout";
 import "./globals.css";
 
 export const metadata = {
@@ -10,7 +9,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="ru">
       <body>
-        <AnimatedLayout>{children}</AnimatedLayout>
+        {children}
       </body>
     </html>
   );
